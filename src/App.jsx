@@ -1,5 +1,6 @@
 import './App.css'
 import './index.css'
+import profileImage from './images/profile.png';
 
 function App() {
   return (
@@ -44,7 +45,7 @@ function App() {
 
         <div className="hero-image">
           <div className="photo-frame">
-            <img src="/src/images/profile.png" alt="Harshitha" className="profile-photo" />
+            <img src={profileImage} alt="Harshitha" className="profile-photo" />
             </div>
           </div>
           <div className="decor decor-one"></div>
